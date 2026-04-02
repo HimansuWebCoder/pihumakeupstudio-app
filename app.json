@@ -1,0 +1,60 @@
+{
+  "expo": {
+    "name": "Pihu Makeup Studio & Salon",
+    "slug": "pihumakeupstudio",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "pihumakeupstudio",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.himansu.pihumakeupstudio"
+    },
+    "android": {
+      "package": "com.himansu.pihumakeupstudio",
+      "permissions": ["INTERNET"],
+      "adaptiveIcon": {
+        "backgroundColor": "#F4F9F6",
+        "foregroundImage": "./assets/images/adaptive-foreground.png",
+        "monochromeImage": "./assets/images/monochrome.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/logo.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff",
+          "dark": {
+            "backgroundColor": "#000000"
+          }
+        }
+      ],
+      "@react-native-community/datetimepicker",
+      "expo-font",
+      "expo-asset"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "ce5e9ec4-9151-4b54-ba7c-5b09f3db6940"
+      }
+    },
+    "owner": "himansuwebcoder"
+  }
+}
